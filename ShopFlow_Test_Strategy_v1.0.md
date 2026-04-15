@@ -1,5 +1,5 @@
 # ShopFlow Test Strategy
-**Version:** 1.0 | **Author:** Senior QA Consultant | **Status:** Approved
+**Version:** 1.0 | **Author:** Primed QA Consultancty Senior QA Consultant - Hagai Krimus | **Status:** Approved
 
 ---
 
@@ -29,11 +29,11 @@ This strategy applies to all testing performed by the QA team across all release
 
 ### 2.1 Quality Philosophy
 
-Quality is a shared responsibility across the entire delivery team — not a gate enforced only by QA. The QA function serves as a quality advocate embedded within the delivery process, shifting testing left to catch defects at the cheapest point in the lifecycle.
+Quality is a shared responsibility across the entire delivery team — not a gate enforced only by QA. The QA function serves as a quality advocate embedded within the delivery process, shifting testing left to catch defects at the cheapest point in the SDLC.
 
 We operate on three core quality principles:
 
-- **Prevent over detect** — Partner with developers and product owners early to clarify requirements and prevent defect injection
+- **Prevent over detect** — Partner with developers and product owners early to clarify requirements and prevent defects early in the SDLC
 - **Risk-based prioritization** — Allocate the most testing effort to the highest-risk, highest-impact functionality
 - **Evidence-based release decisions** — Provide data-driven recommendations (pass rates, coverage metrics, open severity) rather than subjective go/no-go opinions
 
